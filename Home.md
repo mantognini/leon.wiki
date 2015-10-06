@@ -4,7 +4,6 @@
  - for custom types, register them with a global variable (quickly implemented)
  - support for array type -> transform a.length and a(idx) at least
  - support for nested functions -> when parsing function body, return sequence of functions
- - for flexibility, create a class/object for convert -> split into convertFun, ...
 
 ### Arrays
  - impl depends on memory model
