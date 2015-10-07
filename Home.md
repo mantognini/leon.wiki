@@ -3,6 +3,8 @@
  - for custom types, register them with a global variable (quickly implemented)
  - support for array type -> transform a.length and a(idx) at least
  - support for nested functions -> when parsing function body, return sequence of functions
+ - Remove extra ',' in `{ ._1 = true, ._2 = 42, };`
+ - Remove extra ';' in several places
 
 ### Arrays
  - impl depends on memory model
