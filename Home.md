@@ -1,6 +1,5 @@
 ### TODOs:
  - support `foo(if (c) a else b)` -> `decl tmp; if (c) tmp = a; else tmp = b; foo(tmp);`
- - for custom types, register them with a global variable (quickly implemented)
  - support for array type -> transform a.length and a(idx) at least
  - support for nested functions -> when parsing function body, return sequence of functions
 
