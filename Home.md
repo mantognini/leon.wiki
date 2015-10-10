@@ -1,7 +1,4 @@
 ### TODOs:
- - support `foo(if (c) a else b)` -> `decl tmp; if (c) tmp = a; else tmp = b; foo(tmp);`
- - support for array type -> transform a.length and a(idx) at least
- - support for nested functions -> when parsing function body, return sequence of functions
 
 ### Arrays
  - impl depends on memory model
