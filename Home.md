@@ -1,7 +1,6 @@
 ### TODOs:
  - add signature requirement on main function
  - extract nested function
- - support `fun(if (c) x else y)`
 
 ### Arrays
  - impl depends on memory model
