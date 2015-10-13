@@ -1,19 +1,5 @@
 ### TODOs:
- - Debug `ArrayBinarySearchProcedural.scala`
- - if statement inside assertion
-````
-bool __leon_ifelse0;
-  assert((a78.length > 0) && sorted0(a78, 0, (a78.length - 1)) && (a78.length >= 0) && (low8 == 0) && (high7 == (a78.length - 1)) && (res248 == -1) && (res247 >= -1) && (res247 < a78.length) && (0 <= low7) && (low7 <= (high6 + 1)) && (high6 >= -1) && (high6 < a78.length) && if ((res247 >= 0))
-  {
-    assert((res247 >= 0) && (res247 < a78.length)); // Array index out of range
-    __leon_ifelse0 = (a78.data[res247] == key3);
-  }
-  else
-  {
-    __leon_ifelse0 = (! occurs0(a78, 0, low7, key3)) && (! occurs0(a78, (high6 + 1), a78.length, key3));
-  }); // precondition
-```
- - `val` vs `var`
+ - add signature requirement on main function
 
 ### Arrays
  - impl depends on memory model
