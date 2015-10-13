@@ -1,5 +1,6 @@
 ### TODOs:
  - add signature requirement on main function
+ - extract nested function
 
 ### Arrays
  - impl depends on memory model
