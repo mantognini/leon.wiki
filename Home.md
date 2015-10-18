@@ -1,6 +1,7 @@
 ### TODOs:
  - add signature requirement on main function
  - extract nested function
+ - enforce subexpressions execution order: [Java](http://stackoverflow.com/a/6801431/520217) vs [http://stackoverflow.com/a/367663/520217](C)
 
 ### Arrays
  - impl depends on memory model
