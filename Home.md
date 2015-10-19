@@ -2,6 +2,7 @@
  - add signature requirement on main function
  - extract nested function
  - enforce subexpressions execution order: [Java](http://stackoverflow.com/a/6801431/520217) vs [C](http://stackoverflow.com/a/367663/520217)
+ - flatten if-else(if-else) into if-elif-else
 
 ### Arrays
  - impl depends on memory model
