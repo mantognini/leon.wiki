@@ -1,3 +1,5 @@
+### Automatically run Leon on dummy.scala when it is rebuilt or dummy.scala is updated
+
 ```fish
 fswatch (which leon) dummy.scala | while read event
     clear; clear; clear;
@@ -18,5 +20,19 @@ fswatch (which leon) dummy.scala | while read event
         echo "Executing..."
         ./dummy
     end; and echo "Success"; or echo "FAILURE!!! [status = $status]"
+end
+```
+
+### Run Leon on all scala file in the current directory
+
+```fish
+for f in *.scala
+    set b (basename -s .scala $f)
+    set c $b.c
+    set l $b.log
+    rm -f $l
+    begin
+        leon --xlang --genc --o=$c $f; and clang -std=c99 -Weverything $c -o $b; and eval "./$b"
+    end > $l 2>&1; and echo "$b √"; or echo "$b :-("
 end
 ```
