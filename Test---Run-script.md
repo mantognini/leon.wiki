@@ -33,6 +33,6 @@ for f in *.scala
     rm -f $l
     begin
         leon --xlang --genc --o=$c $f; and clang -std=c99 -Weverything $c -o $b; and eval "./$b"
-    end > $l 2>&1; and echo "$b √"; or echo "$b :-("
+    end > $l 2>&1; and echo "$b √"; or echo "$b :-( I got $status"
 end
 ```
