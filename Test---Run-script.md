@@ -12,7 +12,7 @@ fswatch (which leon) dummy.scala | while read event
         cat dummy.c
     end; and begin
         echo "Compiling..."
-        clang dummy.c -std=c99 -Weverything -o dummy
+        clang dummy.c -std=c99 -Weverything -g -O0 -o dummy
     end; and begin
         echo "Analyzing..."
         clang -cc1 -std=c99 -analyze dummy.c
@@ -32,7 +32,7 @@ for f in *.scala
     set l $b.log
     rm -f $l
     begin
-        leon --xlang --genc --o=$c $f; and clang -std=c99 -Weverything $c -o $b; and eval "./$b"
+        leon --xlang --genc --o=$c $f; and clang -std=c99 -Weverything -g -O0 $c -o $b; and eval "./$b"
     end > $l 2>&1; and echo "$b √"; or echo "$b :-( I got $status"
 end
 ```
