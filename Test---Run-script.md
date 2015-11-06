@@ -36,3 +36,13 @@ for f in *.scala
     end > $l 2>&1; and echo "$b √"; or echo "$b :-( I got $status"
 end
 ```
+
+Clean artifacts:
+```fish
+for f in *.scala
+    set b (basename -s .scala $f)
+    set c $b.c
+    set l $b.log
+    rm -rf $l $b $c $b.dSYM
+end
+```
